@@ -1,0 +1,14 @@
+streamlit
+pandas
+plotly
+opencv-python
+ultralytics
+lap
+python-dotenv
+langchain
+langchain-groq
+langchain-openai
+langchain-google-genai
+pydantic
+pytest
+Pillow
