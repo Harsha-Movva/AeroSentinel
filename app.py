@@ -8,7 +8,11 @@ from src.perception.frame_annotator import annotate_frame
 import streamlit as st
 import pandas as pd
 
-from src.memory.database import get_connection, get_database_stats
+from src.memory.database import (
+    get_connection,
+    get_database_stats,
+    initialize_database,
+)
 from src.memory.search import (
     search_frames,
     get_object_summary,
@@ -27,6 +31,8 @@ ALERT_FILE = TELEMETRY_DIR / "alerts.json"
 
 VIDEO_DIR.mkdir(parents=True, exist_ok=True)
 TELEMETRY_DIR.mkdir(parents=True, exist_ok=True)
+# Initialize database tables on app startup
+initialize_database()
 
 
 
